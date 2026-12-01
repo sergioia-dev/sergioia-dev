@@ -1,23 +1,29 @@
-# Sergio IA | Software Developer
+# Sergio Idarraga Aguirre | SIA | Software Developer
 
-**Backend & Cross-Platform Developer** building production-ready systems with Spring Boot and TypeScript. I turn complex problems into clean, maintainable code – whether it's a high-throughput REST API or a pixel-perfect Flutter mobile app.
+Backend Software Developer focused on distributed microservices, declarative Linux environments, and keyboard-driven developer tooling. Currently based in Colombia and finishing my degree in **Tecnología en Desarrollo de Software**.
 
-Currently focused on: **performance optimization**, **type-safe architectures**, and **reproducible dev environments** with Nix.
+- 🌐 **Portfolio:** [sergioia.dev](https://www.sergioia.dev/portfolio)
+- 💼 **LinkedIn:** [linkedin.com/in/sergio-idarraga-aguirre-b8473a319](https://www.linkedin.com/in/sergio-idarraga-aguirre-b8473a319/)
+- 🐙 **GitLab:** [@sergioia-dev](https://gitlab.com/sergioia-dev)
 
-## 🛠️ Tech Stack
-![Java](https://img.shields.io/badge/-Java-007396?logo=java&logoColor=white)
-![Spring](https://img.shields.io/badge/-Spring-6DB33F?logo=spring&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black)
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?logo=flutter&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+---
 
-## 🌱 Currently learning
-- Learning **Docker** and **Podman** for containerization.
-- Reading about Design patterns.
-- Improving my skills with **Spring**.
+### 💼 Experience
 
-## 📫 Find me at
-- [LinkedIn](https://www.linkedin.com/in/sergio-idarraga-aguirre-b8473a319/)
-- [Personal portfolio](www.sergioia.blog/portfolio)
-- [Email](mailto:sergioidarraga2110@gmail.com)
+- **Backend Developer @ Linktic** *(Jun 2026 – Present)*
+  - Building and maintaining backend microservices using **NestJS**, **TypeScript**, **MySQL**, **MSSQL**, and **Docker**, including enterprise financial systems work for **Banco Agrario**.
+
+---
+
+### 🛠️ Featured Projects
+
+- **[sqlview](https://github.com/sergioia-dev/sqlview)** — Open-source terminal SQL viewer and database client designed for fast, keyboard-centric querying.
+- **[cosmic-applet-stay-awake](https://github.com/sergioia-dev)** — COSMIC Desktop panel applet written in **Rust** (`libcosmic`, `zbus`, `systemd-logind`) and packaged with **Nix Flakes** to inhibit laptop suspension on lid close while turning off the display and keeping background tasks and network connections alive.
+- **[sergioia.dev](https://www.sergioia.dev/portfolio)** — Full-stack personal publishing platform and CMS built with **React**, **Express**, **TypeORM**, and **PostgreSQL**, featuring Markdown-to-HTML pre-rendering/caching.
+
+### ⚙️ Tech Stack
+
+- **Backend & APIs:** TypeScript, Node.js, NestJS, Express, Java, Spring, REST, GraphQL, WebSockets
+- **Databases & Caching:** PostgreSQL, MySQL, MSSQL, SQLite, Redis, TypeORM
+- **Systems, DevOps & Tooling:** Nix / NixOS (Flakes), Linux (COSMIC / GNOME), Docker, Rust, Git, Neovim, tmux
+- **Frontend & Mobile:** React, Flutter, Dart
