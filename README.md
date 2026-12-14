@@ -28,7 +28,8 @@ Backend Software Developer focused on distributed microservices, declarative Lin
 - **Systems, DevOps & Tooling:** Nix / NixOS (Flakes), Linux (COSMIC / GNOME), Docker, Rust, Git, Neovim, tmux
 - **Frontend & Mobile:** React, Flutter, Dart
 
-### More
+### Support
 
-Do you like my work? 
+> Do you like my work? 
+
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Z0B52C58TB)
