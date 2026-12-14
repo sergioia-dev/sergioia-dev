@@ -10,7 +10,7 @@ Backend Software Developer focused on distributed microservices, declarative Lin
 
 ### 💼 Experience
 
-- **Backend Developer @ Linktic** *(Jun 2026 – Present)*
+- **Backend Developer @ Linktic** *(January 2026 – Present)*
   - Building and maintaining backend microservices using **NestJS**, **TypeScript**, **MySQL**, **MSSQL**, and **Docker**, including enterprise financial systems work for **Banco Agrario**.
 
 ---
@@ -27,3 +27,8 @@ Backend Software Developer focused on distributed microservices, declarative Lin
 - **Databases & Caching:** PostgreSQL, MySQL, MSSQL, SQLite, Redis, TypeORM
 - **Systems, DevOps & Tooling:** Nix / NixOS (Flakes), Linux (COSMIC / GNOME), Docker, Rust, Git, Neovim, tmux
 - **Frontend & Mobile:** React, Flutter, Dart
+
+### More
+
+Do you like my work? 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Z0B52C58TB)
